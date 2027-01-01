@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Sibling in the vital-force cluster:** **nyamame** (animating-energy-as-cosmic-given) — aseme fills the activating-invocative dimension nyamame does not name.
 - **Cross-family kin:** **manāme** (Polynesian mana, inherited-relational-efficacy) — the closest parallel; aseme is initiatory-divine-authorization where manāme is genealogical-ancestral.
 - **Yoruba sibling:** **ifeqing** (Yoruba *ifẹ́*, love-of-divine) — ifeqing names the relational love between creature and divine; aseme names the activating power that flows from the divine through properly related persons.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
